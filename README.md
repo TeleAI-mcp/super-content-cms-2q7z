@@ -1,2 +1,3 @@
-# super-content-cms-2q7z
-Automated issue comment bot repository
+# Super Content Cms 2Q7Z
+
+Automated issue comment bot repository.
